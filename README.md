@@ -13,7 +13,22 @@
 
 <br />
 
-<img src="docs/preview.png" alt="Studio Rack — Rack swipe, Full-Zip back view, Heavyweight side view, and shopping bag" width="100%" />
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="docs/rack.gif" alt="Swiping the clothes rack with pendulum physics and ribbed-glass sun transition" width="100%" /><br />
+      <sub><strong>Rack &amp; Physics</strong> — swipe &amp; swing</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/flip.gif" alt="Full-Zip hoodie front and back inspection and size selection" width="100%" /><br />
+      <sub><strong>Front / Back</strong> — multi-angle inspect</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/bag.gif" alt="Heavyweight color swatches, side view, and live shopping bag" width="100%" /><br />
+      <sub><strong>Swatches &amp; Bag</strong> — colors &amp; cart</sub>
+    </td>
+  </tr>
+</table>
 
 </div>
 
